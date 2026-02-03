@@ -1,0 +1,28 @@
+html{
+    background-color: rgb(158, 165, 147);
+}
+header img{
+    height:250px;
+}
+nav{
+    margin-top: 10px;
+}
+nav a{
+    text-decoration:none;
+    color:rgb(122, 104, 104);
+    font-size:20px;
+    padding:5px 15px;
+    font-family: Akronim;
+}
+header{
+    text-align: center;
+    background-color: blanchedalmond;
+}
+nav a:hover{
+    color:black;
+    background-color:rgb(81, 131, 0);
+    border-radius:20px 0px 20px 0px;
+    box-shadow: 5px 2px 3px 0px gray;
+    padding:7px 15px;
+    transition:0,7s;
+}
